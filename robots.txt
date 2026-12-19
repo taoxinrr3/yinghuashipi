@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taoxinrr3.github.io/yinghuashipi/sitemap.xml
